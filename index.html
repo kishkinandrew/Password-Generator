@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <title>Password generator</title>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class = "container">
+        <h1>Generate a <span class = "highlight">random password</span></h1>
+        <p>Never use insecure password again</p>
+        
+        <button onclick="generate()">Generate password</button>
+        <div class="passwords">
+        <div class="password" id="pw1-el" onclick = "copyPwOne()"></div>
+        <div class="password" id="pw2-el" onclick = "copyPwTwo()"></div>
+        <div id ="popup" class="popup">Copied!</div> 
+        </div>
+    </div>
+        
+        <script src="index.js"></script>
+    </body>
+</html>
